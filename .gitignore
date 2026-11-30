@@ -1,0 +1,20 @@
+# Installed only for the optional browser tests
+node_modules/
+package-lock.json
+
+# Test and tool output
+test-results/
+playwright-report/
+*.log
+
+# Editor and system files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# The book stays out of this repository
+*.pdf
+*.epub
+*.docx
+book_extract/

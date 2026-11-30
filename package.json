@@ -1,0 +1,19 @@
+{
+  "name": "the-investor-who-learned-to-subtract-interactive-guide",
+  "version": "1.0.0",
+  "description": "An interactive reader's guide to The Investor Who Learned to Subtract by Michael Cheah.",
+  "private": true,
+  "type": "module",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "serve": "node tools/serve.mjs",
+    "start": "node tools/build.mjs && node tools/serve.mjs",
+    "check": "node tools/validate.mjs",
+    "test": "node tools/run-tests.mjs tests",
+    "test:browser": "node tools/run-tests.mjs tests/browser"
+  }
+}
