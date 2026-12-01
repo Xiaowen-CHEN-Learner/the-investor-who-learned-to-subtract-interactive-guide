@@ -90,6 +90,19 @@ Styles and scripts in `docs/assets/` take effect on the next page load, with no 
 
 Page references follow the 106-page draft the guide was built from, labeled "First edition, 2026". If the pagination changes, the references in `content/` are the ones to update.
 
+## Publishing
+
+The `docs/` folder is the whole site, already built, so GitHub Pages can serve it as it is:
+
+1. In the repository on GitHub, open **Settings**, then **Pages**.
+2. Under "Build and deployment", set Source to **Deploy from a branch**, choose the branch `main` and the folder `/docs`, and save.
+
+The site then appears at <https://xiaowen-chen-learner.github.io/the-investor-who-learned-to-subtract-interactive-guide/> and is republished on every push to `main`. Allow a minute or two after each push.
+
+On GitHub's free plan the repository has to be public for Pages to work. Paid plans can also publish from a private repository, and the site is public either way.
+
+Every link in the site is relative, so the same folder works unchanged at that address, under a custom domain, or on any other static host. The empty file `docs/.nojekyll` tells Pages to serve the files as they are.
+
 ## Tests
 
 ```sh
