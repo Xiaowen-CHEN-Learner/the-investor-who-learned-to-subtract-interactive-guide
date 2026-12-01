@@ -2,6 +2,7 @@
   "name": "the-investor-who-learned-to-subtract-interactive-guide",
   "version": "1.0.0",
   "description": "An interactive reader's guide to The Investor Who Learned to Subtract by Michael Cheah.",
+  "homepage": "https://xiaowen-chen-learner.github.io/the-investor-who-learned-to-subtract-interactive-guide/",
   "private": true,
   "type": "module",
   "license": "UNLICENSED",

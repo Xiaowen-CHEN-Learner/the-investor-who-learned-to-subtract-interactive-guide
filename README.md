@@ -2,6 +2,8 @@
 
 A small website for someone reading *The Investor Who Learned to Subtract: Two Futures, Five Mistakes, and the Art of Investing with Less Noise* by Michael Cheah for the first time. It explains the main ideas, gives each chapter its own page, and shows how the chapters connect.
 
+**Read it online:** <https://xiaowen-chen-learner.github.io/the-investor-who-learned-to-subtract-interactive-guide/>
+
 The book itself is not in this repository. Every summary is a short paraphrase written for the guide, with chapter and page references so a reader can go back to the source. The guide is a companion to the book, not a replacement for it.
 
 ## Run it locally
@@ -92,14 +94,9 @@ Page references follow the 106-page draft the guide was built from, labeled "Fir
 
 ## Publishing
 
-The `docs/` folder is the whole site, already built, so GitHub Pages can serve it as it is:
+The site is live at <https://xiaowen-chen-learner.github.io/the-investor-who-learned-to-subtract-interactive-guide/>. GitHub Pages serves the `docs/` folder of the `main` branch as it is, already built, and republishes it on every push to `main`. Allow a minute or two after each push.
 
-1. In the repository on GitHub, open **Settings**, then **Pages**.
-2. Under "Build and deployment", set Source to **Deploy from a branch**, choose the branch `main` and the folder `/docs`, and save.
-
-The site then appears at <https://xiaowen-chen-learner.github.io/the-investor-who-learned-to-subtract-interactive-guide/> and is republished on every push to `main`. Allow a minute or two after each push.
-
-On GitHub's free plan the repository has to be public for Pages to work. Paid plans can also publish from a private repository, and the site is public either way.
+The setting is in the repository on GitHub under **Settings**, then **Pages**: Source is **Deploy from a branch**, with the branch `main` and the folder `/docs`. A copy of this repository needs the same setting to publish its own site, and on GitHub's free plan it has to be a public repository.
 
 Every link in the site is relative, so the same folder works unchanged at that address, under a custom domain, or on any other static host. The empty file `docs/.nojekyll` tells Pages to serve the files as they are.
 
