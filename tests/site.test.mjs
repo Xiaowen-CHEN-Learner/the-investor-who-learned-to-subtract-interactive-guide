@@ -284,4 +284,6 @@ test('assets the pages need are present', () => {
     assert.ok(existsSync(path.join(docs, 'assets/css', m[1])), `site.css refers to ${m[1]}`);
   }
   assert.ok(!/https?:\/\//.test(css), 'the stylesheet loads nothing from other sites');
+  // The site is published as it is, already built. This empty file tells GitHub Pages not to run it through Jekyll.
+  assert.ok(existsSync(path.join(docs, '.nojekyll')), 'docs/.nojekyll');
 });

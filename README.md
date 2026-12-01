@@ -108,9 +108,10 @@ npm run test:browser
 
 Without Playwright these checks are skipped, not failed.
 
-## Rights, and a note before sharing
+## Rights
 
 - The book is © 2026 Michael Cheah, all rights reserved. It is not included here, and the guide does not reproduce passages from it.
-- The guide's summaries are derived from the book. This repository is private. Check with the author before making the repository or the site public.
+- The guide's summaries are short paraphrases derived from the book and written for this guide. They are not the author's text.
+- No open-source licence is attached to this repository.
 - The fonts are Literata and Source Sans 3, both under the SIL Open Font License 1.1. The licence texts are in `docs/assets/fonts/`.
 - The guide is for education only. Nothing in it is investment, financial, tax or legal advice, and the people and companies in the book are fictional.
