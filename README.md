@@ -1,10 +1,10 @@
 # The Investor Who Learned to Subtract: an interactive reader's guide
 
-A small website for someone reading *The Investor Who Learned to Subtract: Two Futures, Five Mistakes, and the Art of Investing with Less Noise* by Michael Cheah for the first time. It explains the main ideas, gives each chapter its own page, and shows how the chapters connect.
+Why does the same market fall force one friend to sell while the other can wait? This companion to Michael Cheah’s *The Investor Who Learned to Subtract: Two Futures, Five Mistakes, and the Art of Investing with Less Noise* follows John and Ray through that decision. You can revisit the scenes by chapter or change the size of the loan in chapter 4 to see how much of a loss lands on the borrower.
 
 **Read it online:** <https://xiaowen-chen-learner.github.io/the-investor-who-learned-to-subtract-interactive-guide/>
 
-The book itself is not in this repository. Every summary is a short paraphrase written for the guide, with chapter and page references so a reader can go back to the source. The guide is a companion to the book, not a replacement for it.
+Each summary uses its own words and points to the chapter and page in the 106-page draft. You’ll need the book to read the original scenes.
 
 ## Run it locally
 

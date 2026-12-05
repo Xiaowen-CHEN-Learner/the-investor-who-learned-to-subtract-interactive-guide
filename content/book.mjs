@@ -32,7 +32,7 @@ export const parts = [
     title: 'The Diagnosis',
     chapters: [1, 2, 3],
     summary:
-      "John's trouble is not a shortage of information. Over several coffees Mary shows him that he owns forty-seven positions he mostly can't explain, chases a dozen urgent ideas a month, and has never said what the money is for.",
+      "Over coffee, Mary asks what John owns. He can barely explain his forty-seven positions. A dozen ideas demand his attention each month, but he has never said what he needs the money for.",
   },
   {
     id: 'two',
@@ -58,7 +58,7 @@ export const home = {
   lede: "A reader's guide to Michael Cheah's parable about an investor, a doctor, and the things he stopped doing.",
   overview: [
     "John subscribes to fifteen newsletters, owns forty-seven positions, and can't tell whether five years of study have made him a better investor. Mary, a friend and a family doctor, won't tell him what to buy. She asks what he could remove.",
-    "Over three years of coffees he gives up five habits, learns from Mary's own past that cutting can go too far, and sees the future he avoided happen to someone he knows. It is a parable and not a system. Nobody in it finds a formula.",
+    "As they meet over the next three years, John gives up five habits. Mary tells him about the four years she spent in cash. Later, the same market fall hits John and his friend Ray, and only one of them has to sell.",
   ],
   // The hero ledger: the book's five mistakes (its own names for them), what removing
   // each one gave John (paraphrasing his recap in chapter 12, pages 86-87), and the
@@ -68,16 +68,16 @@ export const home = {
     { sign: 'minus', removed: 'Borrowing that can force a sale', gained: 'No lender gets to pick his sell date.', chapter: 4 },
     { sign: 'minus', removed: 'Concentration in disguise', gained: 'He can see what he is really exposed to.', chapter: 5 },
     { sign: 'minus', removed: 'Costs that buy nothing', gained: 'Less of the return leaks away.', chapter: 6 },
-    { sign: 'minus', removed: 'Activity without a reason', gained: 'Activity stops passing for progress.', chapter: 7 },
+    { sign: 'minus', removed: 'Activity without a reason', gained: 'He can explain why he made each trade.', chapter: 7 },
     { sign: 'minus', removed: 'Envy and borrowed strategies', gained: "His plan stops taking its cue from someone else's good year.", chapter: 8 },
   ],
   ledgerPlus: {
     kept: 'What had to go back',
-    text: "Company filings he switched off by mistake, and enough invested to grow. Mary once cut so much that she sat in cash for four years. The book's rule is fit, not less.",
+    text: "John starts reading company filings again and keeps enough money invested to meet his goals.",
     chapters: [8, 9],
   },
   guideNote:
-    'This guide is written in its own words. It explains each chapter, points to a scene worth rereading, and shows how the chapters connect. It does not reproduce the book, and the page references are there to send you back to it.',
+    'Each chapter guide points you to a scene and page in the book. The summaries are paraphrases.',
   explore: [
     {
       href: 'threads.html',
